@@ -13,21 +13,17 @@ body {
     display: flex;
     gap: 30px;
     margin-top: 0;
-    margin-left: 24px;
+    margin-left: 30px;
     word-spacing: 2px;
 
 }
 .header__links-list-item {
     list-style: circle;
 }
-    .header__links-list-item_no-bullet {
+.header__links-list-item_no-bullet {
     list-style: none;
     text-decoration: none;
 }
-li {
-    padding-left: 2px;
-}
-
 .header__link {
     text-underline-offset: 4px;
 }
@@ -48,16 +44,27 @@ address {
 .header__address {
     text-underline-offset: 5px;
 }
-
-.cover__image {
-    background-image: url("/ono-tebe-nado/images/cover.jpg");
+.overlay {
+    /*border: 1px solid yellowgreen;*/
+    margin: 165px 50px;
+    width: 1000px;
+    height: 550px;
+}
+.cover {
+    width: 1100px;
+    height: 757px;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    filter: brightness(0.4);
-    width: 1100px;
-    height: 757px;
-    position: relative;
+    background-image:
+            linear-gradient(
+                    rgba(0, 0, 0, 0.6),
+                    rgba(0, 0, 0, 0.6)
+            ),
+            url("/ono-tebe-nado/images/cover.jpg");
+    display: grid;
+    justify-items: center;
+    align-items: center;
 }
 
 .cover__title {
@@ -65,51 +72,45 @@ address {
     height: 355px;
     color: white;
     font-size: 100px;
-    position: absolute;
-    top: 458px;
-    left: 180px;
     font-weight: bold;
     letter-spacing: 30px;
+
 }
 
-.aligned-text {
-    margin-left: 0;
-}
 .letter-spacing-extended {
-    margin: 30px;
+    letter-spacing: 60px;
 }
 .aligned-text_center {
     margin: 10px 285px;
 }
 .aligned-text_right {
-    margin: -10px 555px;
+    margin-left: 583px;
+    margin-top: -10px;
 }
 
 .cover__description {
-    position: absolute;
-    width: 1200px;
     display: flex;
+    gap: 50px;
     font-size: 22px;
     text-transform: uppercase;
+    color: white;
+    margin-top: 147px;
+    margin-left: 28px;
 }
 
 .cover__description-text {
-    position: absolute;
     color: white;
-    word-spacing: 19px;
-    margin-left: 76px;
-    margin-top: -88px;
+    word-spacing: 18px;
 }
 
 .bet-button {
-    position: absolute;
     padding: 12px 32px 11px 31px;
     background-color: transparent;
     color: white;
     font-size: 22px;
     border: 1px solid white;
-    margin-left: 794px;
-    margin-top: -101px;
+    margin-top: -13px;
+    margin-left: 32px;
 }
 
 
@@ -123,6 +124,7 @@ address {
     width: 1052px;
     height: 692px;
     margin: 179px auto;
+    display: grid;
 
 }
 .lots__heading {
@@ -131,150 +133,153 @@ address {
     margin-left: 40px;
     text-transform: uppercase;
 }
+
+
 .lots__card-list {
-    margin-top: 28px;
-    margin-left: -1px;
-    width: 334px;
-    height: 563px;
+    margin-top: 10px;
     display: flex;
     justify-content: space-between;
     list-style: none;
-    gap: 21px;
+    gap: 25px;
 }
 .lots__card-list-item {
-    position: relative;
-    display: grid;
-    /*justify-items: center;*/
-    /*align-items: center;*/
+    color: white;
 }
 .card-link {
     text-decoration: none;
 }
 .card_type_film {
-    padding: 0;
     width: 334px;
     height: 563px;
-    background-image: url("../images/card-lot-01.jpg");
+    background-image:
+            linear-gradient(
+                    rgba(0, 0, 0, 0.6),
+                    rgba(0, 0, 0, 0.6)
+            ),
+            url("../images/card-lot-01.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    filter: brightness(0.4);
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    padding: 40px 40px 48px 40px;
 }
-.card__title {
-    color: white;
-    position: absolute;
-    /*margin-top: 51px;*/
-    left: 42px;
-    top: 51px;
-    font-size: 22px;
-    width: 254px;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-}
-.card__text1 {
-    color: white;
-    position: absolute;
-    left: 40px;
-    top: 370px;
-    width: 254px;
-    font-size: 20px;
-}
-.card__text2 {
-    color: white;
-    position: absolute;
-    left: 43px;
-    top: 157px;
-    width: 254px;
-    font-size: 20px;
-
-}
-
-.card__text3 {
-    color: white;
-    position: absolute;
-    left: 44px;
-    top: 253px;
-    width: 254px;
-    font-size: 20px;
-}
-
 .card_type_book {
+
     width: 334px;
     height: 563px;
-    background-image: url("../images/card-lot-02.jpg");
+    background-image:
+            linear-gradient(
+                    rgba(0, 0, 0, 0.6),
+                    rgba(0, 0, 0, 0.6)
+            ),
+            url("../images/card-lot-02.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    filter: brightness(0.4);
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    padding: 40px 40px 48px 40px;
 }
 
 .card_type_picture {
+
     width: 334px;
     height: 563px;
-    background-image: url("../images/card-lot-03.jpg");
+    background-image:
+            linear-gradient(
+                    rgba(0, 0, 0, 0.6),
+                    rgba(0, 0, 0, 0.6)
+            ),
+            url("../images/card-lot-03.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    filter: brightness(0.4);
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    padding: 40px 40px 48px 40px;
 }
 
+
+.card__title {
+    width: 254px;
+    font-size: 22px;
+    text-decoration: underline;;
+    align-self: flex-start;
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+.card__text {
+    width: 254px;
+    font-size: 20px;
+    justify-self: center;
+    align-self: flex-end;
+    line-height: 1.2;
+}
 
 .lots__look-more-link {
-    position: absolute;
     font-size: 20px;
-    text-underline-offset: 2px;
-    margin-left: 41px;
-    margin-top: 30px;
-
+    text-underline-offset: 4px;
+    align-self: flex-end;
+    margin-left: 40px;
 }
+
+
+
+
+
 
 .about {
     width: 1052px;
     height: 595px;
     display: flex;
     justify-content: space-between;
-    margin: 0 24px;
-    position: relative;
-    ;
+
 }
 
 .about__logo {
     width: 240px;
     height: 240px;
-    position: absolute;
     background-color: black;
     border-radius: 50%;
-
-    margin-top: 0;
-    margin-left: 45px;
-
+    margin-left: 70px;
 }
 .about__logo-image {
     width: 148px;
     height: 114px;
-    margin-top: 65px;
-    margin-left: 48px;
+    margin-left: 47px;
+    margin-top: 66px;
 }
 .about__column {
     width: 693px;
-    height: 475px;
+    height: 449px;
+    padding: 5px;
+    margin-top: 94px;
+    margin-right: 0;
 }
 
-.about__column {
-    margin: 97px 0 13px 354px;
-    padding: 5px;
-}
 .about__title {
     text-transform: uppercase;
     font-size: 40px;
-    margin-bottom: 100px;
+    padding-top: 3px;
+    padding-left: 18px;
+    padding-bottom: 70px;
 }
-.about__text p {
+.about__text{
+    width: 665px;
+    height: 312px;
     font-size: 20px;
-    margin-top: 26px;
-    word-spacing: 1px;
+    margin-left: 18px;
+
 }
 
+.about__text p {
+    margin-top: 30px;
+}
 
 
 
@@ -283,14 +288,10 @@ address {
 
 .footer {
     width: 1000px;
-    height: 100px;
+    height: 98px;
     margin: 150px auto;
     display: flex;
-    justify-items: center;
-    align-items: flex-start;
     justify-content: space-between;
-    position: relative;
-
 }
 .footer address {
     margin: 0;
@@ -298,11 +299,6 @@ address {
     text-underline-offset: 4px;
 }
 
-.footer__menu {
-    position: absolute;
-    margin-left: 423px;
-    margin-top: -1px;
-}
 .footer__social-icon {
     width: 48px;
     height: 48px;
@@ -322,6 +318,11 @@ address {
 .footer__menu {
     font-size: 18px;
     text-align: center;
+}
+
+.footer__menu {
+    margin-left: 37px;
+    margin-top: 0;
 }
 
 
