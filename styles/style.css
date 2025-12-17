@@ -45,14 +45,12 @@ address {
     text-underline-offset: 5px;
 }
 .overlay {
-    /*border: 1px solid yellowgreen;*/
-    margin: 165px 50px;
+    margin: 165px 50px 40px;
     width: 1000px;
     height: 550px;
 }
 .cover {
     width: 1100px;
-    height: 757px;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -122,8 +120,7 @@ address {
 
 .lots {
     width: 1052px;
-    height: 692px;
-    margin: 179px auto;
+    margin: 181px auto;
     display: grid;
 
 }
@@ -136,7 +133,7 @@ address {
 
 
 .lots__card-list {
-    margin-top: 10px;
+    margin-top: 27px;
     display: flex;
     justify-content: space-between;
     list-style: none;
@@ -225,6 +222,7 @@ address {
     font-size: 20px;
     text-underline-offset: 4px;
     align-self: flex-end;
+    margin-top: 30px;
     margin-left: 40px;
 }
 
@@ -235,7 +233,6 @@ address {
 
 .about {
     width: 1052px;
-    height: 595px;
     display: flex;
     justify-content: space-between;
 
@@ -256,7 +253,6 @@ address {
 }
 .about__column {
     width: 693px;
-    height: 449px;
     padding: 5px;
     margin-top: 94px;
     margin-right: 0;
@@ -267,18 +263,16 @@ address {
     font-size: 40px;
     padding-top: 3px;
     padding-left: 18px;
-    padding-bottom: 70px;
 }
 .about__text{
     width: 665px;
-    height: 312px;
     font-size: 20px;
     margin-left: 18px;
-
+    margin-top: 100px;
 }
 
 .about__text p {
-    margin-top: 30px;
+    margin-top: 27px;
 }
 
 
@@ -289,7 +283,7 @@ address {
 .footer {
     width: 1000px;
     height: 98px;
-    margin: 150px auto;
+    margin: 180px auto;
     display: flex;
     justify-content: space-between;
 }
